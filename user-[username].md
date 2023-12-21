@@ -1,8 +1,8 @@
-Путь /user/[username] разрешает получить все данные профиля пользователя по нику (кроме конфиденциальных)
+Путь `/user/[username]` разрешает получить все данные профиля пользователя по нику (кроме конфиденциальных)
 
 ### GET
 
-Запрос: link.fb24m.ru/api/user/fb24m
+Запрос: `https://link.fb24m.ru/api/user/fb24m`
 
 Ответ:
 ```json
@@ -23,7 +23,7 @@
 }
 ```
 
-Неудачный запрос: https://link.fb24m.ru/api/user/thisuserdoesnotexists
+Неудачный запрос: `https://link.fb24m.ru/api/user/thisuserdoesnotexists`
 
 Ответ:
 ```json
