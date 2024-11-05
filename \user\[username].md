@@ -12,13 +12,14 @@
   "message": "success",
   "user": { 
     "id": 3,
-    "avatar": "blob:nodedata:343e9ac2-432f-45b0-8205-4eb1ce93ff3e",
+    "avatar": "https://0.gravatar.com/avatar/d558e89e93013c385f8dde37f3cf4dd787fabe99e95b58157ab405359d2b3392", // ссылка на аватар
     "email": "fakem1ner@yandex.ru", 
     "username": "fb24m",
     "bio": "профессионально нажимаю кнопки",
     "subscribedTo":"null1010,,10,,3,,9,",
     "subscribers":3,
-    "badge":"NextLink"
+    "badge":"NextLink",
+    "pronouns": "" // местоимения (если есть)
   }
 }
 ```
